@@ -1,0 +1,21 @@
+package vinay;
+
+public class leftstar {
+    public static void main(String[] args) {
+
+        for (int i = 1; i <= 5; i++) {
+
+            // Prints spaces
+            for (int j = 1; j <= 5 - i; j++) {
+                System.out.print("  ");
+            }
+
+            // Prints stars
+            for (int j = 1; j <= i; j++) {
+                System.out.print("* ");
+            }
+
+            System.out.println();
+        }
+    }
+}
